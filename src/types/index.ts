@@ -1,6 +1,6 @@
 import type { CloudinaryImage } from "@cloudinary/url-gen/assets/CloudinaryImage";
 
-export type UploadStatus = "idel" | "uploading" | "success" | "error";
+export type UploadStatus = "idle" | "uploading" | "success" | "error";
 
 export type PresetCategory = "style";
 
